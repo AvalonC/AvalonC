@@ -1,35 +1,17 @@
-### Hi there, I'm AvalonC 👋
-A Product manager but also a full-stack developer（amateur）
+<img src="./assets/avalonc.svg" width="100%" alt="AvalonC · Cyber Zone · Memento Mori — 像素海港，日落，屋顶上的猫">
 
-![Static Badge](https://img.shields.io/badge/Java-%23000000?style=flat-square&logo=openjdk&logoColor=white)
-![Static Badge](https://img.shields.io/badge/Anaconda-%2344A833?style=flat-square&logo=anaconda&logoColor=white)
-![Static Badge](https://img.shields.io/badge/HTML-%23E34F26?style=flat-square&logo=html5&logoColor=white)
-![Static Badge](https://img.shields.io/badge/Sass-%23CC6699?style=flat-square&logo=sass&logoColor=white)
-![Static Badge](https://img.shields.io/badge/JavaScript-%23F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Static Badge](https://img.shields.io/badge/JQuery-%230769AD?style=flat-square&logo=jquery&logoColor=white)
+<p align="center">几次「要不我自己做一个？」的后续。</p>
 
-### My motto
+<p align="center">
+  <a href="https://avalonc.github.io/Hverge/#try"><img src="./assets/hverge.svg" width="32%" alt="Hverge · 试试我画的字体"></a>
+  <a href="https://avalonc.github.io/MScBIS/Useful/CourseEnroll/extension.html"><img src="./assets/planner.svg" width="32%" alt="CityU Schedule Planner · 查看选课插件"></a>
+  <a href="https://avalonc.github.io/MScBIS/"><img src="./assets/navigator.svg" width="32%" alt="BIS Navigator · 浏览选课指南"></a>
+</p>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Inter&duration=3000&pause=1000&color=58B2DC&width=435&lines=Memento+Mori;%E5%87%A1%E4%BA%BA%E7%BB%88%E6%9C%89%E4%B8%80%E6%AD%BB" alt="Typing SVG" /></a>
+**[Hverge · 赫瓦格](https://github.com/AvalonC/Hverge)**　一套受《纳米核心》启发的六边形展示字体。
 
-### My Career
-- **Assistant Product Designer**, Kingdee Software(China) Co.,Ltd
-  
-  <img src="https://cdn-yx.kingdee.com/kd_pro/1536230697407890389/202307/6726707302482790.png" width = 150px/>
+**[CityU Schedule Planner](https://github.com/AvalonC/CityU-Schedule-Planner)**　帮港城大学生选课、排课的浏览器插件。
 
-### My Degree
-- **Master of Science** in Business Information Systems (Financial and Intelligent Technology Stream), City University of Hong Kong
+**[BIS Navigator](https://github.com/AvalonC/MScBIS)**　港城大商务资讯系统硕士生的选课指南，汇集课程资料和历届同学的评价。
 
-  <img src="https://template.cityu.edu.hk/template/v2/logo/CityU/CityU_Horizontal_Logo_CMYK.svg" width = 210px/>
-
-- **Bachelor of Management** in Information Management and Information Systems, Kunming University of Science and Technology
-
-  <img src="https://www.kust.edu.cn/images/logo10.png" width = 210px />
-
-
-### Current working
-- CityU Schedule Planner
-- [BIS Navigator](https://avalonc.github.io/MScBIS/)
-- [Navigator_Jyutping](https://avalonc.github.io/navigator_jyutping/)
-
-
+<p align="center">✦　<a href="https://avalonc.github.io/">去博客串门</a>　✦</p>
